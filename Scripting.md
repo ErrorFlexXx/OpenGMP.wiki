@@ -6,4 +6,4 @@ Currently the script interface supports two scripting languages:
 ## OpenGMP Script components:
 The following components are exposed to called scripts:
 
-[ServerClient](../ServerClient)
+[ServerClient](ServerClient)
